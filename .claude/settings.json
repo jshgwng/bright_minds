@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/seed.js)",
+      "Bash(pnpm --version)",
+      "Bash(pnpm approve-builds *)",
+      "Bash(pnpm install *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/health)",
+      "Bash(curl -s -w '\\\\nHTTP %{http_code}\\\\n' -X POST http://localhost:3000/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -d 'sessionId=test123&phoneNumber=%2B254712345678&text=&serviceCode=%2A384%23')",
+      "Bash(curl -s http://localhost:4040/api/tunnels)",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -w '\\\\nHTTP %{http_code}\\\\n' -X POST https://b391-197-239-9-235.ngrok-free.app/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -H 'ngrok-skip-browser-warning: true' -d 'sessionId=test1&phoneNumber=%2B254712345678&text=&serviceCode=%2A384%23')",
+      "Bash(pkill -f \"ngrok http 3000\")",
+      "Bash(curl -sv -X POST https://170b-197-239-9-235.ngrok-free.app/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -H 'ngrok-skip-browser-warning: true' -d 'sessionId=AT-test&phoneNumber=%2B254712345678&networkCode=63902&serviceCode=%2A384%23&text=')",
+      "Bash(curl -sv -X POST http://localhost:3000/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -d 'sessionId=AT-test&phoneNumber=%2B254712345678&networkCode=63902&serviceCode=%2A384%23&text=')",
+      "Bash(pnpm add *)",
+      "Bash(node -e \"require\\('/home/omwesolabs/penguin/node_modules/better-sqlite3'\\); console.log\\('ok'\\)\")",
+      "Bash(node -e \"require\\('/home/omwesolabs/penguin/server/node_modules/better-sqlite3'\\); console.log\\('ok'\\)\")",
+      "Bash(curl -s -X POST http://localhost:3000/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -d 'sessionId=dbg1&phoneNumber=%2B254712345678&text=&serviceCode=%2A384%23')",
+      "Bash(curl -s -X POST http://localhost:3000/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -d 'sessionId=dbg1&phoneNumber=%2B254712345678&text=1&serviceCode=%2A384%23')",
+      "Bash(curl -s -X POST http://localhost:3000/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -d 'sessionId=dbg1&phoneNumber=%2B254712345678&text=1*ORD001&serviceCode=%2A384%23')",
+      "Bash(curl -s -X POST http://localhost:3000/webhook/ussd -H 'Content-Type: application/x-www-form-urlencoded' -d 'sessionId=dbg2&phoneNumber=%2B254712345678&text=ORD001&serviceCode=%2A384%23')",
+      "Bash(pnpm --filter client add bootstrap bootstrap-icons)",
+      "Bash(node --check server/src/data/customers.js)",
+      "Bash(node --check server/src/services/profiler.js)",
+      "Bash(node --check server/src/services/outreach.js)",
+      "Bash(node --check server/src/routes/customers.js)",
+      "Bash(node --check server/src/services/smsService.js)",
+      "Bash(node -e ' *)",
+      "Bash(node src/scripts/seedData.js)"
+    ]
+  }
+}

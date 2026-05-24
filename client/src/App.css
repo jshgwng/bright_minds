@@ -1,0 +1,8 @@
+.left-border-green { border-left: 3px solid #198754 !important; }
+.left-border-amber { border-left: 3px solid #ffc107 !important; }
+.left-border-gray  { border-left: 3px solid #dee2e6 !important; }
+.chat-bubble-user  { max-width: 80%; margin-left: auto; }
+.chat-bubble-agent { max-width: 80%; }
+.stat-card         { border-radius: 0 !important; border-top: none !important; }
+.panel-scroll      { max-height: calc(100vh - 340px); overflow-y: auto; }
+.fade-highlight    { transition: background-color 5s ease; }
